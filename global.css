@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* .btn-primary {
+    @apply p-3 flex-row items-center justify-center rounded-lg bg-[#2a6cff] text-white;
+  } */
+  /* .btn-secondary {
+    @apply p-3 flex-row items-center justify-center rounded-lg bg-[#b3cff9] text-[#2a6cff];
+  } */
+
+  /* .btn-brand-outline {
+    @apply p-3 flex-row items-center justify-center rounded-lg bg-none border border-[#2a6cff] text-[#2a6cff];
+  }
+  .btn-black-outline {
+    @apply p-3 flex-row items-center justify-center rounded-lg bg-none border border-[#222] text-[#222];
+  } */
+
+  /* .btn-text {
+    @apply text-white text-center text-lg font-semibold;
+  } */
+
+  /* .btn-secondary-text {
+    @apply text-[#2a6cff] text-center text-lg font-semibold;
+  } */
+
+  /* --------------------------------------------------------------------- SCREEN */
+  .screen-bg {
+    @apply bg-[#dfdfdf];
+  }
+
+  .screen-white {
+    @apply bg-white;
+  }
+
+  .screen-secondary {
+    @apply bg-[#b3cff9];
+  }
+
+  .screen-padding {
+    @apply px-4 py-6;
+  }
+
+  /* --------------------------------------------------------------------- BACKGROUND */
+  .brand-bg {
+    @apply bg-[#2a6cff];
+  }
+
+  .secondary-bg {
+    @apply bg-[#b3cff9];
+  }
+  .tertiary-bg {
+    @apply bg-[#e5f0ff];
+  }
+  .grey-bg {
+    @apply bg-[#eee];
+  }
+
+  /* --------------------------------------------------------------------- BORDER */
+  .brand-bdr {
+    @apply border border-[#2a6cff];
+  }
+
+  .secondary-bdr {
+    @apply border border-[#b3cff9];
+  }
+
+  .black-bdr {
+    @apply border border-[#222];
+  }
+  .grey-bdr {
+    @apply border border-[#777];
+  }
+  .white-bdr {
+    @apply border border-[#eee];
+  }
+
+  /* --------------------------------------------------------------------- TEXT */
+  .h1-txt {
+    @apply text-2xl font-bold text-center;
+  }
+
+  .h2-txt {
+    @apply text-xl font-bold text-center text-[#222];
+  }
+  .h3-txt {
+    @apply text-lg font-bold text-center text-[#222];
+  }
+
+  .pg-txt {
+    @apply text-base text-center text-[#222];
+  }
+
+  .supporting-text {
+    @apply text-base text-center text-[#777];
+  }
+
+  .brand-txt {
+    @apply text-[#2a6cff];
+  }
+
+  .secondary-txt {
+    @apply text-[#b3cff9];
+  }
+
+  .dark-grey-txt {
+    @apply text-[#333];
+  }
+
+  .grey-txt {
+    @apply text-[#555];
+  }
+
+  .light-grey-txt {
+    @apply text-[#777];
+  }
+  .white-txt {
+    @apply text-[#eee];
+  }
+
+  .black-txt {
+    @apply text-[#111];
+  }
+
+  /* --------------------------------------------------------------------- FORM */
+  .form-field {
+    @apply border border-gray-300 rounded-lg px-4 py-3;
+  }
+
+  .form-label {
+    @apply text-[#555] font-medium text-sm;
+  }
+
+  /* --------------------------------------------------------------------- CARD */
+  .brand-card {
+    @apply p-4 bg-[#2a6cff];
+  }
+  .secondary-card {
+    @apply p-4 bg-[#3e8bff];
+  }
+  /* .secondary-card {
+    @apply p-4 bg-[#b3cff9];
+  } */
+  .white-card {
+    @apply p-4 bg-white;
+  }
+}
