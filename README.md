@@ -1,50 +1,49 @@
-# Welcome to your Expo app 👋
+# Paydrift – Expense Splitting App (In Progress)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Demo Video (current progress):**
+[Watch Demo Here](https://drive.google.com/file/d/1SFdPx79r85_CEcjq1kwdU0NdB69PBQu-/view)
 
-## Get started
+> Note: This project is actively in development. Features and implementation may change as the app evolves.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## About the Project
 
-2. Start the app
+Paydrift is a mobile app for splitting group expenses during trips, outings, and shared activities. It helps users calculate individual dues, track balances, and view payment statuses clearly, making expense sharing simpler and more transparent.
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## Features Plan
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Create groups for shared expenses
+- Add expenses and split amounts among members
+- View individual balances and dues
+- Track payment status within a group
+- Clean and minimal user interface
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## Tech Stack
 
-When you're ready, run:
+- React Native
+- Expo
+- NativeWind (styling)
+
+---
+
+## Installation
 
 ```bash
-npm run reset-project
+git clone https://github.com/rajan-khadkaa/paydrift-mobile-app.git
+cd paydrift-mobile-app
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## Author
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Rajan Khadka
+GitHub: [https://github.com/rajan-khadkaa](https://github.com/rajan-khadkaa)
+Portfolio: [https://rajankhadka-portfolio.vercel.app](https://rajankhadka-portfolio.vercel.app)
